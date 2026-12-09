@@ -1,4 +1,4 @@
-# C-Tree-Tail
+# C-Tree-Queue
 
 # Binary Tree with Level Order Traversal – C Implementation
 
